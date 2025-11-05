@@ -1,0 +1,14 @@
+# Ignorando a pasta node_modules
+node_modules/
+
+.vscode/
+
+# Ignorando um arquivo
+# exemplo: package.json
+package.json
+praticasCRUD.html
+biblioteca.session.sql
+
+# Ignorando todos os arquivos pela extensão/formato
+*.json
+*.txt
